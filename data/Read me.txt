@@ -1,0 +1,50 @@
+Read Me:
+
+This is an offline program that serves the similar purposes as the famous online database "IMDB".
+While this program has limited advantages compared to IMDB, its main advantage over IMDB is that
+this program can be used and maintained while offline.
+
+How this program works :
+
+* You will be asked to choose from many options at times. Please provide the correct inputs in
+  these cases.
+
+* When you are searching for a title, after confirming title type, the program will provide you 
+  the options for searching by keywords or genres. If you choose to search by genres, you will be
+  asked to choose from given options. After choosing an option, you will have the opportunity to
+  filter the options using publishing years or user ratings.
+
+* This program allows you to create and maintain a personalized watchlist while offline.You can
+  add or remove a title in or from your watchlist respectively while viewing the title.
+
+* When you choose the "Watchlist" option, after confirming title type, you can choose to view your
+  full watchlist or you can choose to view a filtered version of it. In this case, the filtering
+  system will work the same way as the one while searching a title.
+
+* When you choose the "Add Title" option, you will be told to enter a password. 
+
+
+  The default password is : "123456"
+
+ 
+  You can change the password anytime by choosing the "Change Password" option from main menu.
+  But make sure to remember the changed password to ensure that you can keep using the program.
+  This password prevents title addition by any unauthorized user as the added title would stay 
+  in the program permanently.
+
+* After inputting all the required informations, the title will be added to the offline database
+  of the program.
+
+* All the inputs in this program will be case sensitive. So, make sure that you are aware of the
+  characters you are going to input.
+
+* Please do not use the character '|' in your inputs. It may cause undefined 
+  behaviour.
+
+* The program functions with the contents of the containing folder as a whole. The files in the
+  folder except for the application are not supposed to be interfered with.
+
+* After any notable action, you will be given the option to return to the main menu of the program
+  or exit the program.
+
+Best of luck out there (^_^)

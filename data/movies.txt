@@ -1,0 +1,16 @@
+The Godfather|The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.|1972|1|/5,6,/
+Fight Club|An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.|1999|1|/5,6,21,12,/
+The Shawshank Redemption|A banker convicted of uxoricide forms a friendship over a quarter century with a hardened convict, while maintaining his innocence and trying to remain hopeful through simple compassion.|1994|1|/6,/
+The Dark Knight|When a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon and Harvey Dent must work together to put an end to the madness.|2008|1|/1,5,6,12,22,/
+The Godfather Part II|The early life and career of Vito Corleone in 1920s New York City is portrayed, while his son, Michael, expands and tightens his grip on the family crime syndicate.|1974|1|/5,6,12,/
+12 Angry Men|The jury in a New York City murder trial is frustrated by a single member whose skeptical caution forces them to more carefully consider the evidence before jumping to a hasty verdict.|1957|1|/6,5,/
+The Lord of the Rings: The Return of the King|Gandalf and Aragorn lead the World of Men against Sauron's army to draw his gaze from Frodo and Sam as they approach Mount Doom with the One Ring.|2003|1|/1,2,7,6,13,12,/
+Schindler's List|In German-occupied Poland during World War II, industrialist Oskar Schindler gradually becomes concerned for his Jewish workforce after witnessing their persecution by the Nazis.|1993|1|/20,6,24,19,13,/
+The Lord of the Rings: The Fellowship of the Ring|A meek Hobbit from the Shire and eight companions set out on a journey to destroy the powerful One Ring and save Middle-earth from the Dark Lord Sauron.|2001|1|/1,2,7,6,13,12,/
+The Good, the Bad and the Ugly|A bounty-hunting scam joins two men in an uneasy alliance against a third in a race to find a fortune in gold buried in a remote cemetery.|1966|1|/1,2,14,6,12,21,/
+Forrest Gump|The history of the United States from the 1950s to the '70s unfolds from the perspective of an Alabama man with an IQ of 75, who yearns to be reunited with his childhood sweetheart.|1994|1|/6,10,4,/
+Nightcrawler|A petty thief desperate for work muscles into the world of crime journalism and becomes the star of his own story as he blurs the line between observer and participant.|2014|2|/5,6,12,/
+Interstellar|When Earth becomes uninhabitable in the future, a farmer and ex-NASA pilot, Joseph Cooper, is tasked to pilot a spacecraft, along with a team of researchers, to find a new planet for humans.|2014|1|/11,2,6,/
+Transformers|An ancient struggle between two Cybertronian races, the heroic Autobots and the evil Decepticons, comes to Earth, with a clue to the ultimate power held by a teenager.|2007|3|/11,1,2,12,/
+Detachment|A substitute teacher who drifts from classroom to classroom finds a connection to the students and teachers during his latest assignment.|2011|2|/6,24,/
+The Secret in Their Eyes|A retired legal counselor writes a novel hoping to find closure for one of his past unresolved homicide cases, and for his unreciprocated love with his superior--both of which still haunt him decades later.|2009|2|/5,6,24,10,9,12,/

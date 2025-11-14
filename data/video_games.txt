@@ -1,0 +1,10 @@
+Disco Elysium|You're a detective tasked with solving a murder in the strange world of Elysium. Utilize a new and innovative skill system to be the detective you want to be. Become a hero or an absolute disaster of a human being.|2019|1|/2,3,10,17,1,/
+What Remains of Edith Finch|Edith Finch travels back to the Finch family home in Washington to explore her ancestral history after recent family events drive her to learn more about herself and the Finches.|2017|1|/2,3,4,10,/
+Red Dead Redemption|A former outlaw is forced by the federal government to hunt down the members of his old gang.|2010|1|/1,2,3,21,/
+Portal|A test subject wakes up in a scientific facility controlled by a sadistic artificial intelligence and must escape with the help of the only instrument she has--a gun that makes portals.|2007|1|/2,3,5,8,22,/
+Portal 2|Many years after "Portal," Chell reawakens at Aperture Science and tries to stop GLaDOS once again with the help of Wheatley, who has his own plans for the historical facility.|2011|1|/2,3,5,8,12,22,/
+Red Dead Redemption II|Amidst the decline of the Wild West at the turn of the 20th century, outlaw Arthur Morgan and his gang struggle to cope with the loss of their way of life.|2018|1|/1,2,3,21,/
+Detroit: Become Human|Three androids go on a quest to discover who they really are.|2018|1|/1,2,3,18,21,/
+Silent Hill 2|After receiving a letter from his late wife, from Silent Hill, James Sunderland heads towards the town to search for her, only to come across a terrifying road of truth and redemption.|2001|1|/1,2,3,9,21,8,/
+King of Fighters '98: The Slugfest|The King of Fighters '98 takes a break from the Orochi plot line and instead is presented as a "Dream Match" game where the KOF roster duke it out for the top spot.|1998|2|/1,7,10,/
+Hollow Knight|In a world of insects, a diminutive knight descends into an ancient and crazed kingdom to save it from it's eternal stasis .|2017|1|/1,2,13,19,/
